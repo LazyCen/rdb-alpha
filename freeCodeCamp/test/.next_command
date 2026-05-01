@@ -313,3 +313,41 @@ cd assets
 mkdir images
 cd images
 touch background.jpg
+__vsc_prompt_cmd_original
+clear
+cd ..
+cd ../..
+cd assets
+ls --color=auto
+cd clients
+cd client
+ls --color=auto
+cd assets
+cd images
+ls --color=auto
+pwd
+cd ../..
+cd images
+cd assets
+cd images
+cd .../...
+cd ...
+cd ../..
+cd images
+cd assets
+cd images
+clear
+cd .../...
+cd ...
+cd ..
+cd ../../..
+pwd
+cd project
+ls --color=auto -a
+cd website
+ls --color=auto
+find -name images
+cd client
+cd assets
+cd images
+cd ../../..
