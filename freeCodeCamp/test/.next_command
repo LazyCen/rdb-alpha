@@ -373,3 +373,12 @@ cd ../../..
 cd /workspace/project/website/images
 cd ..
 ls --color=auto
+find images
+cd client/assets/images
+find -name client/assets/images
+find -name images
+cd ..
+cd..
+cd ..
+cd ..
+find -name images
