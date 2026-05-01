@@ -353,3 +353,17 @@ cd images
 cd ../../..
 cd images
 ls --color=auto
+mv header.png website
+ls --color=auto
+cd websute
+cd website
+ls --color=auto -a
+mv header.png ..
+cd /workspace/project/website/images
+ls --color=auto
+cd ../..
+ls --color=auto
+cd website
+ls --color=auto
+cd /workspace/project/website/images
+mv header.png ..
