@@ -367,3 +367,5 @@ cd website
 ls --color=auto
 cd /workspace/project/website/images
 mv header.png ..
+clear
+ls --color=auto
