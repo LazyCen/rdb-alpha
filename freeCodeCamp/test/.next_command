@@ -223,3 +223,5 @@ ls --color=auto --help
 ls --color=auto -all
 ls --color=auto
 ls --color=auto -a
+__vsc_prompt_cmd_original
+cd .
