@@ -232,3 +232,4 @@ rm touch footer.jpf
 rm footer.jpg
 ls --color=auto
 touch footer.jpeg
+ls --color=auto
