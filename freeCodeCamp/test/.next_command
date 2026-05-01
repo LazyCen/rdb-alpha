@@ -241,3 +241,5 @@ touch CodeAlly.svg
 touch CodeRoad.svg
 touch freeCodeCamp.svg
 ls --color=auto
+start index.html
+mkdir images
