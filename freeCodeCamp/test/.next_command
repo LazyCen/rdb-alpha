@@ -307,3 +307,4 @@ ls --color=auto
 pwd
 find
 cd client
+mkdir assets
