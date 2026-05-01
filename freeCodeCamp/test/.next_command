@@ -287,3 +287,4 @@ mkdir src
 ls --color=auto
 cd ..
 mkdir client/src
+mv index.html client/src
