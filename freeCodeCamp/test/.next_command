@@ -296,3 +296,5 @@ find client
 find
 find -help
 find --help
+clear
+find -name index.html
