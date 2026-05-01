@@ -88,3 +88,4 @@ ls --color=auto
 pwd
 /workspace/project/freeCodeCamp
 ls --color=auto
+cd test
