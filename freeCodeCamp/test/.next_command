@@ -310,3 +310,4 @@ cd client
 mkdir assets
 cd asstes
 cd assets
+mkdir images
