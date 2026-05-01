@@ -382,3 +382,6 @@ cd..
 cd ..
 cd ..
 find -name images
+clear
+ls --color=auto
+mv header.png client/assets/images
