@@ -89,3 +89,4 @@ pwd
 /workspace/project/freeCodeCamp
 ls --color=auto
 cd test
+pwd
