@@ -258,3 +258,6 @@ cd images
 ls --color=auto
 cd ..
 ls --color=auto
+clear
+ls --color=auto
+rm header.png
