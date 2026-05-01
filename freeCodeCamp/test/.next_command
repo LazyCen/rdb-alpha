@@ -227,3 +227,8 @@ __vsc_prompt_cmd_original
 cd .
 touch background.jpg
 touch header.png
+touch footer.jpg
+rm touch footer.jpf
+rm footer.jpg
+ls --color=auto
+touch footer.jpeg
