@@ -243,3 +243,4 @@ touch freeCodeCamp.svg
 ls --color=auto
 start index.html
 mkdir images
+ls --color=auto
