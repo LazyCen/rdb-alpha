@@ -306,3 +306,4 @@ find -name src
 ls --color=auto
 pwd
 find
+cd client
