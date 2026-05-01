@@ -245,3 +245,4 @@ start index.html
 mkdir images
 ls --color=auto
 cp background.jpg images
+cd images
