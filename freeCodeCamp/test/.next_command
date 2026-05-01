@@ -303,3 +303,6 @@ find -name styles.css
 find -name scr
 find -name scr
 find -name src
+ls --color=auto
+pwd
+find
